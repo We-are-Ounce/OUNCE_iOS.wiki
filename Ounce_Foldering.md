@@ -12,11 +12,11 @@
   ├── Secene/
   │   └── View/
   │    	├── Cell/
-  │       │   └── TableviewCell / CollectionviewCell.swift
-  │       ├── Storyboards/
-  │       │   └── View.storyboard
-  │       └── ViewControllers/
-  │             └── ViewVC.swift
+  │     │   └── TableviewCell / CollectionviewCell.swift
+  │     ├── Storyboards/
+  │     │   └── View.storyboard
+  │     └── ViewControllers/
+  │         └── ViewVC.swift
   ├── Pods/
   ├── README.md/
   ├── Podfile/
