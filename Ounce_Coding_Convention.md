@@ -3,7 +3,7 @@
   Coding-Convention
   =================
 
-  ![Swift](https://img.shields.io/badge/Swift-4.2-orange.svg)
+  ![Swift](https://img.shields.io/badge/Swift-5.0-orange.svg)
   [![Creative Commons License](https://img.shields.io/badge/license-CC--BY--4.0-blue.svg)](http://creativecommons.org/licenses/by/4.0/)
 
   [Style Share의 swift-style-guide 문서](https://github.com/StyleShare/swift-style-guide/blob/master/README.md)를 참고해 만든 문서입니다.
