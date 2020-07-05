@@ -2,3 +2,4 @@
 - [폴더링](https://github.com/We-are-Ounce/Ounce_iOS/wiki/Ounce_Foldering)
 - [스크럼 회의](https://github.com/We-are-Ounce/Ounce_iOS/wiki/Ounce_iOS_Scrum)
 - [위크 플로우](https://github.com/We-are-Ounce/Ounce_iOS/wiki/Ounce_Workflow)
+- [Git 관리](https://github.com/We-are-Ounce/OUNCE_iOS/wiki/Git-관리)
